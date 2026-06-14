@@ -1,0 +1,12 @@
+Drop your 3 images into THIS folder (portfolio/public) with these EXACT names:
+
+1. me.jpg                → your headshot (the car selfie)        → shows in the About section
+2. conversion-event.png  → screenshot of conversion-event.com    → shows in the "Conversion Event" work card
+3. ad-results.png        → screenshot of your 3 ad campaign results → shows in the "3,500 TND" work card
+
+Notes:
+- Names are case-sensitive. Use exactly: me.jpg, conversion-event.png, ad-results.png
+- If a file is missing, the site still works (it shows a clean fallback tile instead).
+- After adding them, run `npm run build` again (or just redeploy on Vercel — it rebuilds automatically).
+
+You can delete this txt file once the images are in.
