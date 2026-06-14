@@ -73,7 +73,7 @@ function Nav() {
       <div className="nav-inner">
         <a href="#top" className="logo">Amen Salem<span>.</span></a>
         <div className="nav-right">
-          <span className="avail"><span className="live" />Available · full-time, on-site Tunis</span>
+          <span className="avail"><span className="live" />Available for full-time work</span>
           <a href="#contact" className="nav-cta">Hire me</a>
         </div>
       </div>
@@ -298,7 +298,7 @@ function Portrait() {
   const [ok, setOk] = useState(true)
   return (
     <div className="about-photo">
-      {ok ? <img src="/me.jpg" alt="Amen Salem" onError={() => setOk(false)} /> : <span className="ph-fallback">AS</span>}
+      {ok ? <img src="/me.jpeg" alt="Amen Salem" onError={() => setOk(false)} /> : <span className="ph-fallback">AS</span>}
     </div>
   )
 }
@@ -319,7 +319,7 @@ function About() {
             </div>
             <div className="facts" style={{ marginTop: 24 }}>
               <div className="row"><span className="k">Based</span><span className="v">Manar 1, Tunis</span></div>
-              <div className="row"><span className="k">Availability</span><span className="v">Full-time, on-site (Lac 1)</span></div>
+              <div className="row"><span className="k">Availability</span><span className="v">Full-time</span></div>
               <div className="row"><span className="k">Writes in</span><span className="v">English (specialty), Arabic (in-market)</span></div>
               <div className="row"><span className="k">Formats</span><span className="v">Ads, Landers, VSL/UGC, Emails</span></div>
               <div className="row"><span className="k">Process</span><span className="v">AI-accelerated copywriting</span></div>
@@ -338,7 +338,7 @@ function Contact() {
       <Reveal><div className="section-label" style={{ justifyContent: 'center' }}>The next move</div></Reveal>
       <Reveal delay={0.05}><h2>Let's make your brands <span className="accent">print.</span></h2></Reveal>
       <Reveal delay={0.1}>
-        <p className="lead">I'm in Tunis, ready on-site at Lac 1, and I can turn around a test brief tomorrow. Give me a product and a problem, and I'll give you copy that sells.</p>
+        <p className="lead">I can turn around a test brief by tomorrow. Give me a product and a problem, and I'll give you copy that sells.</p>
       </Reveal>
       <Reveal delay={0.15}>
         <div className="contact-links">
